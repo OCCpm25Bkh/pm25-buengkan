@@ -24,5 +24,5 @@ const DATA=[
 {"date": "2026-12-29", "station": 8.5, "time": "08:00", "source": "GISTDA", "d": [17.3, 21.0, 22.2, 26.8, 22.9, 29.3, 18.8, 21.0]},
 {"date": "2026-12-30", "station": 9.2, "time": "09:00", "source": "GISTDA", "d": [21.3, 26.0, 27.4, 32.4, 28.2, 34.8, 23.4, 25.8]},
 {"date": "2026-12-31", "station": 9.3, "time": "08:00", "source": "GISTDA", "d": [26.7, 32.1, 33.3, 39.4, 34.4, 42.1, 29.3, 32.5]},
-{"date": "2027-01-01", "station": 10.4, "time": "09:00", "source": "GISTDA", "d": [null, null, null, null, null, null, null, null]}
+{"date": "2027-01-01", "station": 10.4, "time": "09:00", "source": "DustBoy", "d": [39.0, 38.0, 32.0, 59.0, 42.0, 20.0, 57.0, 48.0]}
 ];
